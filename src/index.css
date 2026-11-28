@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Amiri", Georgia, serif;
+  --font-sans: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+
+  --color-obsidian: #09090B;
+  --color-obsidian-soft: #111114;
+  --color-obsidian-elevated: #17171B;
+  --color-ivory: #F4F1EA;
+  --color-pewter: #A6A095;
+  --color-champagne: #C8A86B;
+  --color-champagne-muted: #9E824F;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #09090B;
+    color: #F4F1EA;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes golden-meteor {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) rotate(-32deg) scaleX(0.45);
+  }
+  4% {
+    opacity: var(--meteor-opacity, 0.45);
+    transform: translate3d(-45px, 28px, 0) rotate(-32deg) scaleX(1);
+  }
+  16% {
+    opacity: var(--meteor-opacity, 0.45);
+    transform: translate3d(-260px, 162px, 0) rotate(-32deg) scaleX(1);
+  }
+  24% {
+    opacity: 0;
+    transform: translate3d(-390px, 244px, 0) rotate(-32deg) scaleX(0.6);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(-390px, 244px, 0) rotate(-32deg) scaleX(0.6);
+  }
+}
+
+.golden-meteor-streak {
+  will-change: transform, opacity;
+  animation-name: golden-meteor;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-iteration-count: infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

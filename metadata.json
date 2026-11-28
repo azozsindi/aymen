@@ -1,0 +1,6 @@
+{
+  "name": "مجوهرات أيمن رزق | Ayman Rizq Jewelry",
+  "description": "دار عريقة منذ عام 1980م متخصصة في الذهب الأبيض والفل، الساعات الفاخرة، والأطقم المرصعة بالأحجار الكريمة الطبيعية والماس في رد سي مول بجدة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
